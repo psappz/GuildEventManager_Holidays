@@ -5,6 +5,7 @@
 ## Version: 0.1.0-dev
 ## Dependencies: GuildEventManager
 ## X-License: MIT
+## X-Curse-Project-ID: 1835213
 ## IconTexture: Interface\Icons\INV_Holiday_Christmas_Present_01
 
 Locales.lua
