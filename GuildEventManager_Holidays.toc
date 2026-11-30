@@ -2,7 +2,7 @@
 ## Title: GuildEventManager Holidays
 ## Notes: Holiday events for GuildEventManager. Feast of Winter Veil (gift giving, Secret Santa, snowball fight, snowball duels, Greench hunt), Lunar Festival (elder rally, meeting) and Love is in the Air (guild ball).
 ## Author: psappz
-## Version: 0.1.0
+## Version: 1.0.0
 ## Dependencies: GuildEventManager
 ## X-License: MIT
 ## X-Curse-Project-ID: 1835213

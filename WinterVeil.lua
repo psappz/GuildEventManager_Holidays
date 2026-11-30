@@ -94,7 +94,7 @@ local function isSnowball(spell)
 end
 H.IsSnowball = isSnowball
 
--- the last casts with a target (for /gem holiday: is the target readable on Forever?)
+-- the last casts with a target (for /gem debug holiday: is the target readable on Forever?)
 local function logCast(x)
   local s = H.Store()
   s.casts = s.casts or {}
@@ -606,8 +606,8 @@ H.GACH = {
 
 -- (the module is registered in Register.lua, after all holidays added their types)
 
--- /gem holiday: status of Winter Veil, areas and the last snowballs (probe)
-API.AddCommand("holiday", function()
+-- /gem debug holiday: status of Winter Veil, areas and the last snowballs (probe)
+API.AddDebugCommand("holiday", function()
   local hol = API.Holiday("winterveil")
   if hol then
     API.Print(L.HOL_CMD_WV:format(API.FormatTime(hol.start, "date"), API.FormatTime(hol.finish, "date"), hol.active and L.HOL_RUNNING or L.HOL_NOT_RUNNING))
